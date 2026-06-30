@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR4j0007/SBCK/v1
+canonical_location: https://kanripo.org/bkk/KR4j0007/SBCK/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 山谷琴趣外篇
+  date: '2015-09-12 01:31:35.835095'
+  source:
+    repository: kanripo
+    path: KR4j0007
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4j0007_000-SBCK.yaml, hash: 'sha256:67f16b5d96897942a5036c929f20e74a7f829b776add5530265156946abeef0b'}
+  - {seq: 1, filename: KR4j0007_001-SBCK.yaml, hash: 'sha256:ba31ec71efbc9a209e9a850ccd918c4aa80f81bb5ada4984beae93d3e2590bb9'}
+  - {seq: 2, filename: KR4j0007_002-SBCK.yaml, hash: 'sha256:eef57e349df33692cd077e4e81b7c052cc4592d7a6dbaef409a913965491b05e'}
+  - {seq: 3, filename: KR4j0007_003-SBCK.yaml, hash: 'sha256:64f8820106a19bbb7ac2810ced276797d143c16792a61e786a95817664d244d9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4j0007_000-SBCK.markers.yaml, hash: 'sha256:442aac8747336e86b4720251ae28598fcec90c86c9839ad811079abab40b20a0'}
+  - {seq: 1, role: markers, filename: assets/KR4j0007_001-SBCK.markers.yaml, hash: 'sha256:8f0007e01e6c4e74dd5facd4a02d05206858ce0d0fc4dda8a5c4cef1f9c09094'}
+  - {seq: 2, role: markers, filename: assets/KR4j0007_002-SBCK.markers.yaml, hash: 'sha256:3cd57791ad0b15ac2528c929e15cbc43425899f5c49b109ae9622ad9c348537c'}
+  - {seq: 3, role: markers, filename: assets/KR4j0007_003-SBCK.markers.yaml, hash: 'sha256:28e8922b1a811b40fa3077986f8cf5670febc0cd836564fc6a01d3aef844f3f3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4j0007_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 458
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4j0007_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 2071
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4j0007_SBCK_002-1a
+    span:
+    - body
+    - 0
+    - 1532
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4j0007_SBCK_003-1a
+    span:
+    - body
+    - 0
+    - 2015
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:aa2c12de7142a02a8eaa53e0de452c0c0f3e015d418e3702ac4bf2c5d025d547
